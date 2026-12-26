@@ -1,9 +1,9 @@
-const cacheName = "raiden-Cookieclicker2.mp4-3.0.0-PublicRelease-OS_11171 (open-source, affc6e7a245c1e3baee343276d90552e16c17528)";
+const cacheName = "raiden-Cookieclicker2.mp4-3.0.2-PublicRelease-OS_11184 (open-source, ad63bfa9c0ed3185fc2ac022049e50857d9a1d82)";
 const contentToCache = [
-    "Build/823e2057c1befef83e1bbb0cfc9687de.loader.js",
-    "Build/12f034cea83a99b642308643202c812c.framework.js",
-    "Build/21716e53f81acdfdeced8126d83ac735.data",
-    "Build/3666b4d15b15520d1b943c12b2915d27.wasm",
+    "Build/9df96da4f077d018daf1b50c85c8ea20.loader.js",
+    "Build/9950b76a545bd76eafbde0ff9f9c6ad9.framework.js",
+    "Build/1965479a1d53bfba9e62c0703136bb59.data",
+    "Build/83469325e3136c70342961bc4b6f7e82.wasm",
     "TemplateData/style.css"
 
 ];
